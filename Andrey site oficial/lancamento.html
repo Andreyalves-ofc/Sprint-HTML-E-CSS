@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lançamento - Ford</title>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&amp;display=swap" rel="stylesheet"/>
+</head>
+<body>
+<header>
+<div class="logo">
+<img alt="Logo Ford" src="img/logo.png"/>
+</div>
+<div>
+<nav class="navbar">
+<button class="menu-toggle" id="menu-toggle">☰</button>
+<ul class="nav-list" id="nav-list">
+<li><a href="home.html">Home</a></li>
+<li><a href="lancamento.html">Lançamento</a></li>
+<li><a href="contato.html">Contato</a></li>
+</ul>
+</nav>
+</div>
+<div></div>
+</header>
+<main>
+<section class="video-section">
+<h2>Conheça o Novo Ford Future X</h2>
+<p>O carro que une design, tecnologia e sustentabilidade em um só modelo.</p>
+<div class="video-container">
+<iframe allowfullscreen="" frameborder="0" height="315" src="https://www.youtube.com/embed/vQsryuNmsL0" width="100%"></iframe>
+<div> <p> <br>Descubra um novo nível de performance com a Ford Ranger 2022.
+  Potente, inteligente e feita para encarar qualquer desafio, esta picape foi criada para quem vive intensamente o trabalho e o lazer.
+  Com tecnologia avançada e design imponente, ela é a parceira ideal em qualquer jornada.
+  Ford Ranger. A força que move o Brasil.
+  Estamos há gerações nesta terra – e seguimos firmes com ela.</p>
+</div>
+</section>
+<section class="galeria">
+<img alt="Veículo 1" src="img/carro1.jpg"/>
+<img alt="Veículo 2" src="img/carro2.jpg"/>
+<img alt="Veículo 3" src="img/carro3.jpg"/>
+</section>
+<section class="tabela-modelos">
+<h3>Modelos disponíveis</h3>
+<table>
+<thead>
+<tr>
+<th>Modelo</th>
+<th>Preço</th>
+<th>Comparar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Future X Eco</td>
+<td>R$ 120.000</td>
+<td><input name="comparar1" type="checkbox"/></td>
+</tr>
+<tr>
+<td>Future X GT</td>
+<td>R$ 145.000</td>
+<td><input name="comparar2" type="checkbox"/></td>
+</tr>
+<tr>
+<td>Future X Titanium</td>
+<td>R$ 165.000</td>
+<td><input name="comparar3" type="checkbox"/></td>
+</tr>
+</tbody>
+</table>
+<button class="btn-comparar">Comparar</button>
+</section>
+</main>
+
+<script>
+    document.getElementById('menu-toggle').onclick = function () {
+      document.getElementById('nav-list').classList.toggle('active');
+    };
+  </script>
+
+<footer style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; padding: 20px; background-color: #003478;">
+<div style="display: flex; align-items: center; gap: 10px; color: white;">
+<strong>Redes Sociais:</strong>
+<a href="https://www.instagram.com/fordbrasil/" target="_blank"><img alt="Instagram" src="img/instagram.png" width="30"/></a>
+<a href="https://www.facebook.com/FordBrasil/?locale=pt_BR" target="_blank"><img alt="Facebook" src="img/facebook.png" width="30"/></a>
+<a href="https://twitter.com/Ford" target="_blank"><img alt="Twitter" src="img/twitter.png" width="30"/></a>
+</div>
+<p>&copy; 2025 Ford. Todos os direitos reservados. Criado por Andrey.</p>
+<div>
+<img alt="Logo Ford" src="img/logo.png" width="80"/>
+</div>
+</footer>
+</body>
+</html>
